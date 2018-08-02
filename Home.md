@@ -1,7 +1,7 @@
 Welcome to the qroilib wiki!
 
 ==== Using qroilib in Raspberry pi
-
+<pre>
 1. Razbian down and installation
 
 2. ssh enable
@@ -139,3 +139,4 @@ sudo apt-get install gedit
 sudo apt-get install libexiv2-dev
 sudo apt-get install liblcms2-dev
 
+</pre>
