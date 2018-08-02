@@ -20,7 +20,7 @@ sudo raspi-config
 5. setting ip address
 sudo vi /etc/network/interfaces
 
-auto lo</>
+auto lo
 iface lo inet loopback
 auto eth0
 allow-hotplug eth0
