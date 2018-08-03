@@ -93,7 +93,7 @@ cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D WITH_TBB
 make –j4
 pkg-config --modversion opencv
 
-12. Lib 확인
+12. Verify Lib
 pi@raspberrypi:~/opencv/opencv-3.4.1/build $ cat /etc/ld.so.conf.d/*
 /opt/vc/lib
 # Multiarch support
@@ -107,14 +107,14 @@ pi@raspberrypi:~/opencv/opencv-3.4.1/build $ cat /etc/ld.so.conf.d/*
 sudo sh -c 'echo '/usr/local/lib' > /etc/ld.so.conf.d/opencv.conf'
 sudo ldconfig
 
-13. Pkgconfig 추가작업(필요시)
+13. Pkgconfig (if you needed)
 $ sudo sh -c 'echo PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/lib/pkgconfig >> /etc/bash.bashrc'
 $ sudo sh -c 'echo export PKG_CONFIG_PATH >> /etc/bash.bashrc'
 
-14. 컴파일 path확인
+14. Verify compile path
 pkg-config --libs --cflags opencv
 
-15. Pi cam 설치
+15. Install Pi cam
 sudo su
 raspi-config
     interfaceing options  P1 Camera [enable]
