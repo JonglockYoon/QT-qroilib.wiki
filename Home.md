@@ -10,7 +10,7 @@ raspi-config
     interfaceing options  ssh [enable]
 
 3. connect using putty 
-192.168.1.248 (ifconfig 로 확인된 ip address) 로 접속
+connect 192.168.1.248 (ifconfig ip address)
 id : pi password : raspberry
 
 4. change password
