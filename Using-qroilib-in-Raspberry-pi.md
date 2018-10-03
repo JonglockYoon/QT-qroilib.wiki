@@ -1,6 +1,4 @@
-Welcome to the qroilib wiki!
 
-==== Using qroilib in Raspberry pi
 <pre>
 1. Razbian down and installation
 
