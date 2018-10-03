@@ -1,4 +1,4 @@
-1. 관련 패키지 설치
+## **1. 관련 패키지 설치**
 $ sudo apt update
 $ sudo apt install git
 $ sudo apt install pkg-config
@@ -8,7 +8,7 @@ $ sudo apt install mesa-common-dev libglu1-mesa-dev
 $ sudo apt install libglew-dev libdevil-dev libglm-dev freeglut3-dev libassimp-dev libglfw3-dev
 $ sudo apt install libexiv2-dev libpulse-dev
 
-2. QT5 설치
+**## 2. QT5 설치**
 QT5설치는 http://webnautes.tistory.com/1120 사이트를 참조합니다.
 C/C++ 컴파일러와 C/C++를 위한 라이브러리, 헤더파일, make같은 유틸리티 도구 등이 포함되어 있는 build-essential 패키지를 설치합니다.
 
@@ -26,7 +26,7 @@ export PATH=/home/jerry1455/Qt5.11.2/5.11.2/gcc_64/bin/:/home/jerry1455/Qt5.11.2
 수정 내용을 현재 환경에 적용합니다.
 $ source ~/.bashrc
 
-3. OpenCV 설치
+**## 3. OpenCV 설치**
 OpenCV 3.4.3 설치는 http://webnautes.tistory.com/916 사이트를 참조합니다
 $ sudo apt install libjpeg-dev libtiff5-dev libpng-dev
 $ sudo apt install libavcodec-dev libavformat-dev libswscale-dev libxvidcore-dev libx264-dev libxine2-dev
@@ -49,7 +49,7 @@ $ cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D WITH_T
 $ make
 $ pkg-config --modversion opencv
 
-3. qroilib Download 및 qroilib Make
+**## 4. qroilib Download 및 qroilib Make**
 qroilib source를 download합니다. 
 $ git clone https://github.com/JonglockYoon/QT-qroilib
 $ cd QT-qroilib
@@ -64,7 +64,7 @@ $ make
 $ sudo make install
 
 
-4. qroilib sample program compile 및 실행
+**## 5. qroilib sample program compile 및 실행**
 Program표시  => Qt Creator  => Open Project => qroisimulator.pro 를 로드합니다.
 
 Ctrl + B를 눌러 compile 합니다.
